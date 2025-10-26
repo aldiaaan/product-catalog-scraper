@@ -37,13 +37,6 @@ bun run dev
 
 ```
 
-for production
-
-```bash
-bun run start
-
-```
-
 The server will start on `http://localhost:3000`
 
 ## 📖 API Usage
