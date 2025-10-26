@@ -1,0 +1,35 @@
+Write a JavaScript function designed to be executed within Puppeteer's `page.evaluate()`.
+
+This function must scrape the following information from the page's HTML:
+
+1.  **title**
+2.  **description**
+3.  **price**
+4.  **currency**
+
+The function should not accept any arguments and must return a single object with the extracted data, like this:
+
+```json
+{
+  "title": "...",
+  "description": "...",
+  "price": "...",
+  "currency": "..."
+}
+```
+
+**Important constraints:**
+
+  * Use `document.querySelector()` or `document.querySelectorAll()` to find the elements.
+  * Make sure description is the full description of the product, not just the first paragraph and there is no html element.
+  * Make sure to handle potential `null` values gracefully (e.g., using optional chaining `?.` or checks) to prevent errors if an element is not found. Return `null` or an empty string for any missing fields.
+  * Trim any excess whitespace from the extracted text.
+  * Price should be parsed to float.
+
+Here is the relevant HTML structure to use for creating the selectors:
+
+```html
+{{ html }}
+```
+
+Please provide *only* the complete JavaScript function in string format and nothing else, ready to be passed directly to `page.evaluate()`. Should be in IIFE format.
